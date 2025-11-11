@@ -1,0 +1,23 @@
+<div class="task-list">
+	<div class="add">
+		<input [(ngModel)]="newTask" placeholder="New task" />
+		<button (click)="addTask()">Add</button>
+	</div>
+
+	<div class="filters">
+		<button (click)="setFilter('all')">All</button>
+		<button (click)="setFilter('active')">Active</button>
+		<button (click)="setFilter('done')">Done</button>
+	</div>
+
+	<ul>
+		<li *ngFor="let t of filteredTasks; let i = index">
+			<app-task-item
+				[task]="t"
+				[index]="i"
+				(remove)="onRemoveTask($event)"
+				(toggle)="onToggleTask($event)"
+			></app-task-item>
+		</li>
+	</ul>
+</div>

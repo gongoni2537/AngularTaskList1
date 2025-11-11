@@ -1,0 +1,11 @@
+<li [class.done]="task.done">
+  <div class="left">
+    <input
+      type="checkbox"
+      [checked]="task.done"
+      (change)="toggleDone()"
+    />
+  <span>{{ task.text }}</span>
+  </div>
+  <button (click)="deleteTask()">X</button>
+</li>

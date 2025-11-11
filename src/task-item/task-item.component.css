@@ -1,0 +1,4 @@
+/* minimal styles */
+li { list-style: none; }
+.left { display: flex; align-items: center; gap: 8px; }
+.done { text-decoration: line-through; }
